@@ -1,124 +1,178 @@
-# Hi, I'm Rajdeep Kumar Singh 👋
+<h1 align="center">👋 Heyyy, I'm Rajdeep Kumar Singh! 🚀🤖</h1>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Rajdeep%20Kumar%20Singh-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://rajdeepsinghportfolio.vercel.app/)
-# 💫 About Me:
-I am currently working on Agentic AI projects.<br>I am currently learning architecture, orchestration of Ai models<br>
+<h3 align="center">🧠 AI / ML Engineer in the making · 🎓 B.Tech CSE (AI & Data Science) '27 · 📍 Hyderabad, India 🇮🇳</h3>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajdeep-kumar-singh-ai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://rajdeepsinghportfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://huggingface.co/rajdeepkumar200"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
+  <a href="mailto:rajdeepkumar200@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_rajdeepsingh_official?igsh=NnRiM2p6dmh5YnZp) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rajdeep-kumar-singh-ai) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Its_Me_Rajdeep) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Rajdeepkumar200@gmail.com) 
+<p align="center">✨ I fine-tune LLMs 🦙, break things 😅, fix them 🛠️, and ship AI that actually works in the real world 🌍 ✨</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=rajdeepkumar200&theme=dark&hide_border=false)<br/>
+---
+
+## 📑 Table of Contents 📚
+
+- [💫 About Me](#-about-me)
+- [⚡ Quick Highlights](#-quick-highlights)
+- [💼 Work Experience](#-work-experience)
+- [🛠️ My Tech Stack](#️-my-tech-stack)
+- [🚀 Featured Projects](#-featured-projects)
+- [📊 GitHub Stats](#-github-stats)
+- [🎯 What I'm Up To Right Now](#-what-im-up-to-right-now)
+- [🏆 Achievements & Stuff I'm Proud Of](#-achievements--stuff-im-proud-of)
+- [📫 Let's Connect!](#-lets-connect)
+
+---
+
+## 💫 About Me
+
+- 👋 Hi again! I'm **Rajdeep** — a final-year-ish engineering student who fell in love with AI 🤖❤️ and never looked back 😄
+- 🎓 Pursuing **B.Tech in Computer Science (AI & Data Science)** at **CT University** 🎓 — CGPA **8.5/10** 📈, graduating **July 2027** 🎉
+- 💼 Currently an **AI Intern @ Megaviz, Hyderabad** 🏢 — more on that below 👇
+- 🧪 My playground = **LLMs 🦙 + RAG 🔍 + NLP 🗣️ + Computer Vision 👀**
+- 🌱 Right now I'm deep into **Agentic AI** 🤖🕸️ — how AI models are orchestrated, chained & made to actually *do* things ⚙️
+- 💬 Ask me about **QLoRA fine-tuning, hallucination mitigation, or why my model worked on my laptop but not in demo** 😂🤦‍♂️
+- ⚡ Fun fact: I debug better with music on 🎧🎶 and chai nearby ☕😌
+
+---
+
+## ⚡ Quick Highlights
+
+| 🏷️ Thing | ✨ Details |
+|---|---|
+| 🎓 Degree | B.Tech CSE (AI & Data Science), CT University |
+| 📊 CGPA | 8.5 / 10 |
+| 💼 Latest Role | AI Intern @ Megaviz 🚀 |
+| 🧠 Core Skills | LLM Fine-tuning · RAG · NLP · Computer Vision |
+| 📍 Location | Hyderabad, India 🇮🇳 |
+| 💼 Open To | AI/ML Internships & Entry-level Roles ✅ |
+
+---
+
+## 💼 Work Experience
+
+### 🤖 AI Intern — Megaviz, Hyderabad 📍 *(Jun – Aug 2026)*
+
+- 🔍 Built **MicroRCA** — an AI-powered microservice root-cause analysis engine 🕵️‍♂️⚙️
+- 🧩 Combined **NLP (Drain3 + Sentence-BERT)**, **anomaly detection (Isolation Forest + LSTM-Autoencoder)** and a **4-signal causal engine backed by XGBoost** 📊
+- ⚡ Result? Incident identification went from **hours ⏳ → under 3 seconds** 🤯🔥
+- ✅ Validated with **24/24 passing tests** across 5 test suites 🧪✔️
+
+### 👁️ ML Intern — BrainOVision, Hyderabad 📍 *(Jun – Aug 2025)*
+
+- ✋ Trained a **real-time gesture recognition system** using MediaPipe + Python 🐍
+- 📸 **5,000+ samples**, **20+ gesture classes**, **92–95% accuracy** 🎯 at **sub-50ms latency** ⚡
+- 🌗 Built an evaluation harness across **6 lighting conditions** 💡🌙 — cut false-positive triggers by **31%** 📉🙌
+
+### 📊 Data Science Intern — IBM-Affiliated Program *(Jun – Aug 2024)*
+
+- 🎬 Built a **hybrid recommendation engine** (supervised learning + collaborative filtering) on **100K+ records** 🗂️
+- 📈 Hit **RMSE 0.88** & **Precision@10 0.82** 🎯
+- 🚀 Optimised the NumPy training loop and cut runtime by **28%** ⏱️💨
+
+---
+
+## 🛠️ My Tech Stack
+
+### 🧠 AI / ML 🤖
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+
+### 🎯 Stuff I Specialise In ✨
+
+> 🦙 **QLoRA / PEFT Fine-tuning** · ⛓️ **LangChain** · 🔍 **RAG Pipelines** · 🗣️ **NLP** · 👀 **Computer Vision** · ✍️ **Prompt Engineering**
+
+### 💻 Development 🌐
+
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+
+---
 
 ## 🚀 Featured Projects
 
-<br/>
+### 🏥 1. Medical LLM — Clinical Q&A 🩺🤖
 
-<div align="center">
+🔗 [**medical-llm-clinical-qa**](https://github.com/rajdeepkumar200/medical-llm-clinical-qa)
 
-<!-- ██ ADVANCED ██ -->
-<table cellpadding="20" width="540">
-<tr><td align="center" bgcolor="#1a0005">
-<img src="https://img.shields.io/badge/ADVANCED-FF4444?style=flat-square&labelColor=7F0000"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/medical--llm--clinical--qa-FF4444?style=for-the-badge&labelColor=2a0008&logo=github&logoColor=FF4444" width="420"/>
-<br/><br/>
-<a href="https://github.com/rajdeepkumar200/medical-llm-clinical-qa">
-<img src="https://img.shields.io/badge/View_Repository_%E2%86%92-FF4444?style=flat-square&labelColor=2a0008"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM_%7C_NLP_%7C_Healthcare-FF6B6B?style=flat-square"/>
-<br/><br/>
-<sub><b>Fine-tuned LLM for medical question answering & clinical diagnosis support</b></sub>
-</td></tr>
-</table>
+> An end-to-end LLM system for **region-aware medical Q&A** 🗺️💊 — because a generic chatbot answer is NOT enough when health is involved ⚠️
 
-<br/>
+- 🦙 Fine-tuned LLM with **QLoRA / PEFT** 🎛️
+- 🛡️ **4-layer hallucination mitigation** — greedy decoding + Wikipedia RAG 📚 + prompt engineering ✍️ + OCR validation 🔎
+- 🖥️ Dark-themed **Gradio UI** with streaming inference 🌊⚡
+- 📦 Full MLOps journey: data pipeline ➡️ training ➡️ quantised deployment 🚀
 
-<!-- ██ INTERMEDIATE x3 ██ -->
-<table cellpadding="0" cellspacing="6" width="540">
-<tr>
-<td align="center" width="33%">
-<table cellpadding="12" width="100%">
-<tr><td align="center" bgcolor="#0d0020">
-<img src="https://img.shields.io/badge/INTERMEDIATE+-A855F7?style=flat-square&labelColor=4A1B8C"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Text--to--Image--generator-A855F7?style=for-the-badge&labelColor=1a0035&logo=github&logoColor=A855F7" width="170"/>
-<br/><br/>
-<a href="https://github.com/rajdeepkumar200/Text-to-Image-generator">
-<img src="https://img.shields.io/badge/View_Repo_%E2%86%92-A855F7?style=flat-square&labelColor=1a0035"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Diffusion-FF6B6B?style=flat-square"/>
-<br/><br/>
-<sub><b>AI image synthesis from text prompts</b></sub>
-</td></tr>
-</table>
-</td>
-<td align="center" width="33%">
-<table cellpadding="12" width="100%">
-<tr><td align="center" bgcolor="#000d20">
-<img src="https://img.shields.io/badge/INTERMEDIATE-3B82F6?style=flat-square&labelColor=1E3A8A"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/gesture__os__control-3B82F6?style=for-the-badge&labelColor=001530&logo=github&logoColor=3B82F6" width="170"/>
-<br/><br/>
-<a href="https://github.com/rajdeepkumar200/gesture_os_control">
-<img src="https://img.shields.io/badge/View_Repo_%E2%86%92-3B82F6?style=flat-square&labelColor=001530"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/MediaPipe-00897B?style=flat-square"/>
-<br/><br/>
-<sub><b>Control OS with hand gestures</b></sub>
-</td></tr>
-</table>
-</td>
-<td align="center" width="33%">
-<table cellpadding="12" width="100%">
-<tr><td align="center" bgcolor="#001410">
-<img src="https://img.shields.io/badge/INTERMEDIATE-14B8A6?style=flat-square&labelColor=0F766E"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Movie--recommendation--system-14B8A6?style=for-the-badge&labelColor=002018&logo=github&logoColor=14B8A6" width="170"/>
-<br/><br/>
-<a href="https://github.com/rajdeepkumar200/Movie-recommendation-system">
-<img src="https://img.shields.io/badge/View_Repo_%E2%86%92-14B8A6?style=flat-square&labelColor=002018"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<br/><br/>
-<sub><b>Personalized movie recommendations</b></sub>
-</td></tr>
-</table>
-</td>
-</tr>
-</table>
+### 🎨 2. Text-to-Image Generator 🖼️✨
 
-<br/>
+🔗 [**Text-to-Image-generator**](https://github.com/rajdeepkumar200/Text-to-Image-generator)
 
-<!-- ██ BEGINNER ██ -->
-<table cellpadding="16" width="360">
-<tr><td align="center" bgcolor="#001408">
-<img src="https://img.shields.io/badge/BEGINNER-22C55E?style=flat-square&labelColor=14532D"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Daily--Habit--Tracker-22C55E?style=for-the-badge&labelColor=002010&logo=github&logoColor=22C55E" width="280"/>
-<br/><br/>
-<a href="https://github.com/rajdeepkumar200/Daily-Habit-Tracker">
-<img src="https://img.shields.io/badge/View_Repo_%E2%86%92-22C55E?style=flat-square&labelColor=002010"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<br/><br/>
-<sub><b>Simple habit tracking web application</b></sub>
-</td></tr>
-</table>
+> Type a prompt ✍️➡️ get an image 🎨🤯 — powered by Stable Diffusion!
 
-</div>
+- 🌈 Fine-tuned **Stable Diffusion v1.5** with **LoRA** on 5,000 LAION-5B pairs 🖼️
+- 📈 **CLIP score +37%** (0.24 → 0.33) 🎯 and generation time **−42%** (3.6s → 2.1s) ⚡ via FP16 + attention slicing 🔪
+- 🚀 Deployed on **Hugging Face Spaces** 🤗 — 99.2% uptime across 1,000+ requests ✅
+
+### ✋ 3. Gesture OS Control 🖐️💻
+
+🔗 [**gesture_os_control**](https://github.com/rajdeepkumar200/gesture_os_control)
+
+> Control your whole desktop with hand gestures 🪄✋ — no mouse, no keyboard, just vibes 😎✨
+
+- 👀 Real-time hand tracking with **OpenCV + MediaPipe** 📸
+- ⌨️ Bonus: a **dual-hand virtual keyboard** 🤲⌨️
+- 🎯 Born from my BrainOVision internship work on gesture recognition 🙌
+
+### 🎬 4. Movie Recommendation System 🍿🎥
+
+🔗 [**Movie-recommendation-system**](https://github.com/rajdeepkumar200/Movie-recommendation-system)
+
+> Netflix-style personalised recommendations 🎞️ — tell it what you loved ❤️, it finds your next binge 📺😍
+
+- 🤝 Collaborative filtering + content-based signals 🧩
+- 🐍 Built with **Python · Scikit-Learn · Pandas** 📊
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rajdeepkumar200&show_icons=true&theme=dark&hide_border=false" alt="GitHub Stats 📊" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajdeepkumar200&layout=compact&theme=dark&hide_border=false" alt="Top Languages 💻" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rajdeepkumar200&theme=dark&hide_border=false" alt="GitHub Streak 🔥" />
+</p>
+
+<p align="center">🔥 Yes, I chase the green squares 🟩🟩🟩 — consistency > motivation 💪😤</p>
+
+---
+
+## 🎯 What I'm Up To Right Now
+
+- 🔭 Working on **Agentic AI projects** 🤖🕸️
+- 🌱 Learning **AI architecture & orchestration** 🏗️🧠
+- 👯 Looking to collaborate on **LLM / GenAI open-source projects** 🌍🤝
+- 💼 Hunting for my next **AI/ML opportunity** 🎯👀
+- ✍️ Documenting my builds right here on GitHub 📚✨
+
+---
+
+## 🏆 Achievements & Stuff I'm Proud Of
+
+- 🎖️ **Vice President, TechVerse Technical Club** @ CT University — scaled events from **300+ ➡️ 600+ participants** 📈🎉, secured **₹5L+ sponsorships** 💰🤝
+- 🏅 **IBM Professional Certifications** — Data Science 📊, Machine Learning 🤖, Business Intelligence 📈, Big Data 🗄️
+- 💻 **ECSoc Summer of Code 2026** — **10+ merged PRs** on a client-facing production codebase 🔀✅
+- 🥉 **Buildathon LPU — 3rd Place** 🏆 for a decentralised medical records system 🏥⛓️
+
+---
+
+## 📫 Let's Connect!
+
+<p align="center">
+  💼 <a href="https://www.linkedin.com/in/rajdeep-kumar-singh-ai">LinkedIn</a> · 🌐 <a href="https://rajdeepsinghportfolio.vercel.app/">Portfolio</a> · 🤗 <a href="https://huggingface.co/rajdeepkumar200">Hugging Face</a> · 📧 <a href="mailto:rajdeepkumar200@gmail.com">rajdeepkumar200@gmail.com</a>
+</p>
+
+<p align="center">⭐ If something I built helped you, a star would make my day 🥺✨⭐</p>
+<p align="center">🚀 Thanks for stopping by — now go build something awesome! 💪🔥</p>
