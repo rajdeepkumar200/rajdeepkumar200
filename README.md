@@ -56,7 +56,7 @@
 
 ### 🤖 AI Intern — Megaviz, Hyderabad 📍 *(Jun – Aug 2026)*
 
-- 🔍 Built **MicroRCA** — an AI-powered microservice root-cause analysis engine 🕵️‍♂️⚙️
+- 🔍 Built **[MicroRCA](https://github.com/rajdeepkumar200/MicroRCA)** — an AI-powered microservice root-cause analysis engine 🕵️‍♂️⚙️
 - 🧩 Combined **NLP (Drain3 + Sentence-BERT)**, **anomaly detection (Isolation Forest + LSTM-Autoencoder)** and a **4-signal causal engine backed by XGBoost** 📊
 - ⚡ Result? Incident identification went from **hours ⏳ → under 3 seconds** 🤯🔥
 - ✅ Validated with **24/24 passing tests** across 5 test suites 🧪✔️
